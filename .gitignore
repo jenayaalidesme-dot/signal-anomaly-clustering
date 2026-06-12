@@ -1,0 +1,36 @@
+# =============================================================================
+# CRITICAL: confidential industrial data — never commit
+# =============================================================================
+*.pkl
+*.parquet
+*.csv
+!figures/*.csv  # keep this just in case figures need a small reference csv
+data/
+raw/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Outputs from clustering
+clustering_*.csv
+*_resultats.csv
+
+# Environments
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Distribution
+build/
+dist/
+*.egg-info/
